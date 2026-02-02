@@ -6,76 +6,99 @@
     <title>🧪 Emoji Alchemy</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Righteous&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Animated grid background -->
-    <div class="grid-overlay"></div>
-    <div class="noise"></div>
-    
-    <div class="container">
-        <header class="main-header">
-            <div class="header-glow"></div>
-            <h1 class="title">
-                <span class="title-icon">🧪</span>
-                EMOJI ALCHEMY
-                <span class="title-icon">⚗️</span>
+    <!-- Decorative circles background -->
+    <div class="bg-circles">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        <div class="circle circle-3"></div>
+        <div class="circle circle-4"></div>
+        <div class="circle circle-5"></div>
+    </div>
+
+    <div class="game-container">
+        <!-- Game Header -->
+        <header class="game-header">
+            <div class="header-decoration">
+                <span class="emoji-float">✨</span>
+                <span class="emoji-float">⭐</span>
+                <span class="emoji-float">💫</span>
+            </div>
+            <h1 class="game-title">
+                <span class="title-emoji">🧪</span>
+                Emoji Alchemy
+                <span class="title-emoji">⚗️</span>
             </h1>
-            <p class="tagline">// COMBINE ELEMENTS TO CREATE MAGIC //</p>
+            <p class="game-subtitle">Mix & Match to Create Magic!</p>
             
-            <div class="stats-panel">
-                <div class="stat-card">
-                    <div class="stat-label">DISCOVERED</div>
-                    <div class="stat-value" id="discoveredCount">4</div>
+            <div class="game-stats">
+                <div class="stat-bubble">
+                    <div class="stat-icon">🎯</div>
+                    <div class="stat-info">
+                        <span class="stat-label">Discovered</span>
+                        <span class="stat-number" id="discoveredCount">4</span>
+                    </div>
                 </div>
-                <button id="resetBtn" class="danger-btn">
-                    <span class="btn-icon">⚠️</span>
-                    RESET LAB
+                <button id="resetBtn" class="reset-button">
+                    <span class="button-icon">🔄</span>
+                    Reset Game
                 </button>
             </div>
         </header>
 
-        <div class="lab-grid">
-            <!-- Crafting Area -->
-            <section class="crafting-section">
-                <div class="section-header">
-                    <h2>⚡ CRAFTING STATION</h2>
-                    <div class="header-line"></div>
+        <!-- Main Game Area -->
+        <div class="game-board">
+            <!-- Crafting Zone -->
+            <div class="crafting-panel">
+                <div class="panel-header">
+                    <h2 class="panel-title">
+                        <span class="title-icon">⚡</span>
+                        Crafting Lab
+                    </h2>
                 </div>
                 
-                <div id="craftingZone" class="crafting-zone">
-                    <div class="zone-grid"></div>
-                    <p class="zone-hint">
-                        <span class="hint-icon">→</span>
-                        DRAG ELEMENTS HERE TO COMBINE
-                        <span class="hint-icon">←</span>
-                    </p>
+                <div id="craftingZone" class="mixing-bowl">
+                    <div class="bowl-sparkles">
+                        <span>✨</span>
+                        <span>✨</span>
+                        <span>✨</span>
+                    </div>
+                    <p class="mix-hint">Drag emojis here to combine!</p>
                 </div>
                 
-                <button id="clearBtn" class="clear-btn">
-                    <span class="btn-icon">🗑️</span>
-                    CLEAR STATION
+                <button id="clearBtn" class="clear-button">
+                    <span class="button-icon">🗑️</span>
+                    Clear Lab
                 </button>
-            </section>
+            </div>
 
             <!-- Elements Collection -->
-            <section class="collection-section">
-                <div class="section-header">
-                    <h2>🔮 YOUR ELEMENTS</h2>
-                    <div class="header-line"></div>
+            <div class="collection-panel">
+                <div class="panel-header">
+                    <h2 class="panel-title">
+                        <span class="title-icon">🎨</span>
+                        Your Elements
+                    </h2>
                 </div>
                 
-                <div id="emojiList" class="emoji-grid">
+                <div id="emojiList" class="elements-grid">
                     <!-- Emojis will be dynamically added here -->
                 </div>
-            </section>
+            </div>
         </div>
     </div>
 
-    <!-- Discovery Notification -->
-    <div id="discoveryNotification" class="discovery-alert">
-        <div class="alert-glow"></div>
+    <!-- Discovery Popup -->
+    <div id="discoveryNotification" class="discovery-popup">
+        <div class="popup-stars">
+            <span>⭐</span>
+            <span>✨</span>
+            <span>💫</span>
+            <span>⭐</span>
+        </div>
         <span class="discovery-text"></span>
     </div>
 
