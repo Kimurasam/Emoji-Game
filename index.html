@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🧪 Emoji Alchemy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Righteous&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated grid background -->
+    <div class="grid-overlay"></div>
+    <div class="noise"></div>
+    
+    <div class="container">
+        <header class="main-header">
+            <div class="header-glow"></div>
+            <h1 class="title">
+                <span class="title-icon">🧪</span>
+                EMOJI ALCHEMY
+                <span class="title-icon">⚗️</span>
+            </h1>
+            <p class="tagline">// COMBINE ELEMENTS TO CREATE MAGIC //</p>
+            
+            <div class="stats-panel">
+                <div class="stat-card">
+                    <div class="stat-label">DISCOVERED</div>
+                    <div class="stat-value" id="discoveredCount">4</div>
+                </div>
+                <button id="resetBtn" class="danger-btn">
+                    <span class="btn-icon">⚠️</span>
+                    RESET LAB
+                </button>
+            </div>
+        </header>
+
+        <div class="lab-grid">
+            <!-- Crafting Area -->
+            <section class="crafting-section">
+                <div class="section-header">
+                    <h2>⚡ CRAFTING STATION</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div id="craftingZone" class="crafting-zone">
+                    <div class="zone-grid"></div>
+                    <p class="zone-hint">
+                        <span class="hint-icon">→</span>
+                        DRAG ELEMENTS HERE TO COMBINE
+                        <span class="hint-icon">←</span>
+                    </p>
+                </div>
+                
+                <button id="clearBtn" class="clear-btn">
+                    <span class="btn-icon">🗑️</span>
+                    CLEAR STATION
+                </button>
+            </section>
+
+            <!-- Elements Collection -->
+            <section class="collection-section">
+                <div class="section-header">
+                    <h2>🔮 YOUR ELEMENTS</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div id="emojiList" class="emoji-grid">
+                    <!-- Emojis will be dynamically added here -->
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Discovery Notification -->
+    <div id="discoveryNotification" class="discovery-alert">
+        <div class="alert-glow"></div>
+        <span class="discovery-text"></span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
